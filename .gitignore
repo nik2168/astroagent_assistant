@@ -1,0 +1,39 @@
+# Python
+backend/.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+.eggs/
+
+# Secrets & local DB (never commit)
+backend/.env
+backend/*.db
+backend/astroagent.db
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+
+# TypeScript build cache
+*.tsbuildinfo
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Note: eval scorecards (backend/eval/results/run_*.csv) and history.csv
+# are intentionally tracked for the assignment deliverable.
